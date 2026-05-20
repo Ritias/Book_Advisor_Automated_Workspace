@@ -1,0 +1,32 @@
+# Ignore Visual Studio workspace files
+.vs/
+backend/.vs/
+*.sln
+
+
+*.vcxproj
+ITproject/*.vcxproj
+*.vcxproj.filters
+ITproject/*.vcxproj.filters
+*.vcxproj.user
+ITproject/*.vcxproj.user
+*.suo
+ITproject/*.suo
+*.user
+ITproject/*.user
+
+# VS build folders inside ITproject/
+x64/
+backend/x64/
+x86/
+backend/x86/
+
+# CMake build folders
+backend/cmake-build-debug/
+backend/cmake-build-release/
+
+CMakeFiles
+build/
+frontend/build/
+
+.idea/

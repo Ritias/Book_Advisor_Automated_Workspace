@@ -1,0 +1,19 @@
+//
+// Created by ritias on 23.04.2026.
+//
+
+#ifndef _ORIGINDATE_H
+#define _ORIGINDATE_H
+#include <string>
+#include<iostream>
+
+class OriginDate {
+private:
+    int year_;
+public:
+    OriginDate(int year);
+    OriginDate();
+    std::string getYear() const;
+};
+
+#endif //_ORIGINDATE_H
